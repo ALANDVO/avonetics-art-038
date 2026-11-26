@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "repository": "alandvo/avonetics-art-038",
+  "images": [
+    {
+      "source": "covers/ep/a_20261125_204248_4423d3.jpg",
+      "bytes": 50844,
+      "localMtime": 1795639379.2155442,
+      "file": "images/8c5194f0809a90b9021b0fc16cabfaa83f04234f276c5541c9373a26ce509fcb.jpg",
+      "sha256": "8c5194f0809a90b9021b0fc16cabfaa83f04234f276c5541c9373a26ce509fcb"
+    },
+    {
+      "source": "covers/ep/a_20261126_000317_42a248.jpg",
+      "bytes": 47059,
+      "localMtime": 1795651408.4297428,
+      "file": "images/698d652e5c5fc490b7579df090aed20ab33a6c2b769e625ee7e269c760329d46.jpg",
+      "sha256": "698d652e5c5fc490b7579df090aed20ab33a6c2b769e625ee7e269c760329d46"
+    },
+    {
+      "source": "covers/ep/a_20261126_045913_882b87.jpg",
+      "bytes": 57544,
+      "localMtime": 1795669165.5665789,
+      "file": "images/da39f171308e345eca989be904923c49c3ff7a13450ff8afaadef48e179f8c0e.jpg",
+      "sha256": "da39f171308e345eca989be904923c49c3ff7a13450ff8afaadef48e179f8c0e"
+    },
+    {
+      "source": "covers/ep/a_20261126_050141_a47ac7.jpg",
+      "bytes": 75033,
+      "localMtime": 1795669311.427502,
+      "file": "images/8a2022885b111548d3cf6b4562b3f29a07c61b02bbb8a8a25fc5e50490cb3429.jpg",
+      "sha256": "8a2022885b111548d3cf6b4562b3f29a07c61b02bbb8a8a25fc5e50490cb3429"
+    },
+    {
+      "source": "covers/ep/a_20261126_054128_dce8fb.jpg",
+      "bytes": 53724,
+      "localMtime": 1795671697.950361,
+      "file": "images/5adcaad0942608aa4a57f0d2e4ead6f2d5ffec42bcd76abf2cdd429067beacc5.jpg",
+      "sha256": "5adcaad0942608aa4a57f0d2e4ead6f2d5ffec42bcd76abf2cdd429067beacc5"
+    },
+    {
+      "source": "covers/ep/a_20261126_151646_81b62c.jpg",
+      "bytes": 80254,
+      "localMtime": 1795706221.2963707,
+      "file": "images/7754d807ded14b46b42624b49a7ddb709d4f19e71733f4dd78b08edb28cd003a.jpg",
+      "sha256": "7754d807ded14b46b42624b49a7ddb709d4f19e71733f4dd78b08edb28cd003a"
+    },
+    {
+      "source": "covers/ep/a_20261126_184042_8e6731.jpg",
+      "bytes": 47054,
+      "localMtime": 1795718452.09504,
+      "file": "images/fbf0082133419fe8813038a1e0c36a96350d7fb93a374d18b0ec5fe7f4b3c158.jpg",
+      "sha256": "fbf0082133419fe8813038a1e0c36a96350d7fb93a374d18b0ec5fe7f4b3c158"
+    }
+  ]
+}
